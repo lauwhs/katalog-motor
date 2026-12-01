@@ -59,7 +59,7 @@
   ],
   "trusted_images": true,
   "source": "https://www.astra-honda.com/hondabigbike/product/adventure/honda-cb500x",
-  "checked": "2026-11-30"
+  "checked": "2026-12-01"
  },
  {
   "id": "honda-cb650r",
@@ -136,7 +136,7 @@
   ],
   "trusted_images": true,
   "source": "https://www.astra-honda.com/hondabigbike/product/naked/honda-cb650r",
-  "checked": "2026-11-30"
+  "checked": "2026-12-01"
  },
  {
   "id": "honda-cbr1000rr-r",
@@ -198,7 +198,7 @@
   ],
   "trusted_images": true,
   "source": "https://www.astra-honda.com/hondabigbike/product/sport/honda-cbr1000rr-r",
-  "checked": "2026-11-30"
+  "checked": "2026-12-01"
  },
  {
   "id": "honda-cbr1000rr-r-2",
@@ -265,7 +265,7 @@
   ],
   "trusted_images": true,
   "source": "https://www.astra-honda.com/hondabigbike/product/sport/honda-cbr1000rr-r-2",
-  "checked": "2026-11-30"
+  "checked": "2026-12-01"
  },
  {
   "id": "honda-crf1100l-africa-twin-adventure-sports",
@@ -332,7 +332,7 @@
   ],
   "trusted_images": true,
   "source": "https://www.astra-honda.com/hondabigbike/product/adventure/honda-crf1100l-africa-twin-adventure-sports",
-  "checked": "2026-11-30"
+  "checked": "2026-12-01"
  },
  {
   "id": "honda-gold-wing-1800",
@@ -368,48 +368,12 @@
    "ban": "Depan: 130/70R-18 M/C 63H; Belakang: 200/55R-16 M/C 77H",
    "fitur": "Airbag, Smart Key System, Electric Clutch System, Walking Mode, lampu LED"
   },
-  "image": "https://www.astra-honda.com/hondabigbike/photos/20250521103503_honda-gold-wing-1800.jpg",
+  "image": null,
   "image_credit": "Astra Honda Motor",
-  "gallery": [
-   {
-    "url": "https://www.astra-honda.com/hondabigbike/media/1008/revImage-article_LOGO-ANNIVERSARY.png",
-    "caption": "Honda Gold Wing 50th Anniversary Edition",
-    "tag": "Foto"
-   },
-   {
-    "url": "https://www.astra-honda.com/hondabigbike/media/1001/Image-article_GL800_ED_rev1.jpg",
-    "caption": "ULTIMATE PERFORMANCE OF TOURING MACHINE",
-    "tag": "Foto"
-   },
-   {
-    "url": "https://www.astra-honda.com/hondabigbike/media/999/e_airbag4_1-ezgif.com-gif-maker.gif",
-    "caption": "Airbag System",
-    "tag": "Foto"
-   },
-   {
-    "url": "https://www.astra-honda.com/hondabigbike/media/985/Thumbnail-Feature_GL800_ED_AIRBAG.png",
-    "caption": "Honda Bigbike",
-    "tag": "Foto"
-   },
-   {
-    "url": "https://www.astra-honda.com/hondabigbike/media/981/Bike-gallery-GL1800_Location_Goldwing_Tour_Red_0025.jpg",
-    "caption": "Honda Gold Wing 50th Anniversary Special Edition",
-    "tag": "Foto"
-   },
-   {
-    "url": "https://www.astra-honda.com/hondabigbike/media/982/Bike-gallery-GL1800_Location_Goldwing_Tour_Red_0028.jpg",
-    "caption": "Honda Gold Wing 50th Anniversary Special Edition",
-    "tag": "Foto"
-   },
-   {
-    "url": "https://www.astra-honda.com/hondabigbike/media/983/Bike-gallery-GL1800_Location_Goldwing_Tour_Red_0032.jpg",
-    "caption": "Honda Gold Wing 50th Anniversary Special Edition",
-    "tag": "Foto"
-   }
-  ],
+  "gallery": [],
   "trusted_images": true,
   "source": "https://www.astra-honda.com/hondabigbike/product/cruiser/honda-gold-wing-1800",
-  "checked": "2026-11-30"
+  "checked": "2026-12-01"
  },
  {
   "id": "honda-nx-500",
@@ -476,7 +440,7 @@
   ],
   "trusted_images": true,
   "source": "https://www.astra-honda.com/hondabigbike/product/adventure/honda-nx-500",
-  "checked": "2026-11-30"
+  "checked": "2026-12-01"
  },
  {
   "id": "honda-rebel",
@@ -523,7 +487,7 @@
   ],
   "trusted_images": true,
   "source": "https://www.astra-honda.com/hondabigbike/product/cruiser/honda-rebel",
-  "checked": "2026-11-30"
+  "checked": "2026-12-01"
  },
  {
   "id": "honda-rebel-1100",
@@ -585,7 +549,7 @@
   ],
   "trusted_images": true,
   "source": "https://www.astra-honda.com/hondabigbike/product/cruiser/honda-rebel-1100",
-  "checked": "2026-11-30"
+  "checked": "2026-12-01"
  },
  {
   "id": "honda-xl750-transalp",
@@ -652,6 +616,6 @@
   ],
   "trusted_images": true,
   "source": "https://www.astra-honda.com/hondabigbike/product/adventure/xl750-transalp",
-  "checked": "2026-11-30"
+  "checked": "2026-12-01"
  }
 ]
