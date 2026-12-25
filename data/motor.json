@@ -89,7 +89,7 @@
   ],
   "trusted_images": true,
   "source": "https://www.astra-honda.com/product/adv-160",
-  "checked": "2026-12-23",
+  "checked": "2026-12-24",
   "perf": {
    "release": {
     "basis": "berita",
@@ -189,7 +189,7 @@
   ],
   "trusted_images": true,
   "source": "https://www.astra-honda.com/product/beat",
-  "checked": "2026-12-23",
+  "checked": "2026-12-24",
   "perf": {
    "release": {
     "basis": "berita",
@@ -280,7 +280,7 @@
   ],
   "trusted_images": true,
   "source": "https://www.astra-honda.com/product/beat-street",
-  "checked": "2026-12-23",
+  "checked": "2026-12-24",
   "perf": {
    "release": {
     "basis": "berita",
@@ -375,7 +375,7 @@
   ],
   "trusted_images": true,
   "source": "https://www.astra-honda.com/product/cb-150-verza",
-  "checked": "2026-12-23",
+  "checked": "2026-12-24",
   "perf": {
    "release": {
     "basis": "berita",
@@ -488,7 +488,7 @@
   ],
   "trusted_images": true,
   "source": "https://www.astra-honda.com/product/cb-150-r",
-  "checked": "2026-12-23",
+  "checked": "2026-12-24",
   "perf": {
    "release": {
     "basis": "berita",
@@ -600,7 +600,7 @@
   ],
   "trusted_images": true,
   "source": "https://www.astra-honda.com/product/cb-150-x",
-  "checked": "2026-12-23",
+  "checked": "2026-12-24",
   "perf": {
    "release": {
     "basis": "berita",
@@ -694,7 +694,7 @@
   ],
   "trusted_images": true,
   "source": "https://www.astra-honda.com/product/cbr-150-r",
-  "checked": "2026-12-23",
+  "checked": "2026-12-24",
   "perf": {
    "release": {
     "basis": "berita",
@@ -810,7 +810,7 @@
   ],
   "trusted_images": true,
   "source": "https://www.astra-honda.com/product/cbr-250-rr",
-  "checked": "2026-12-23",
+  "checked": "2026-12-24",
   "perf": {
    "release": {
     "basis": "berita",
@@ -927,7 +927,7 @@
   ],
   "trusted_images": true,
   "source": "https://www.astra-honda.com/product/crf-150-l",
-  "checked": "2026-12-23",
+  "checked": "2026-12-24",
   "perf": {
    "release": {
     "basis": "berita",
@@ -1107,7 +1107,7 @@
   ],
   "trusted_images": true,
   "source": "https://www.astra-honda.com/product/crf-250-l",
-  "checked": "2026-12-23",
+  "checked": "2026-12-24",
   "perf": {
    "release": {
     "basis": "berita",
@@ -3630,7 +3630,7 @@
    }
   ],
   "source": "https://www.kawasaki-motor.co.id/id-id/sepeda-motor/d-tracker/supermoto/d-tracker-x",
-  "checked": "2026-12-23"
+  "checked": "2026-12-24"
  },
  {
   "id": "kawasaki-eliminator",
@@ -3727,7 +3727,7 @@
    }
   ],
   "source": "https://www.kawasaki-motor.co.id/id-id/sepeda-motor/eliminator/street-cruiser/eliminator",
-  "checked": "2026-12-23",
+  "checked": "2026-12-24",
   "perf": {
    "release": {
     "basis": "berita",
@@ -3834,7 +3834,7 @@
    }
   ],
   "source": "https://www.kawasaki-motor.co.id/id-id/sepeda-motor/kle/rally-adventure/kle500",
-  "checked": "2026-12-23",
+  "checked": "2026-12-24",
   "perf": {
    "release": {
     "basis": "berita",
@@ -3929,7 +3929,7 @@
    }
   ],
   "source": "https://www.kawasaki-motor.co.id/id-id/sepeda-motor/klx/off-road/klx140r",
-  "checked": "2026-12-23",
+  "checked": "2026-12-24",
   "perf": {
    "release": {
     "basis": "berita",
@@ -4010,7 +4010,7 @@
    }
   ],
   "source": "https://www.kawasaki-motor.co.id/id-id/sepeda-motor/klx/dual-purpose-150/klx150",
-  "checked": "2026-12-23",
+  "checked": "2026-12-24",
   "perf": {
    "release": {
     "basis": "berita",
@@ -4105,7 +4105,7 @@
    }
   ],
   "source": "https://www.kawasaki-motor.co.id/id-id/sepeda-motor/klx/dual-purpose-150/klx150-s",
-  "checked": "2026-12-23",
+  "checked": "2026-12-24",
   "perf": {
    "release": {
     "basis": "berita",
@@ -4204,7 +4204,7 @@
    }
   ],
   "source": "https://www.kawasaki-motor.co.id/id-id/sepeda-motor/klx/dual-purpose-150/klx150-se",
-  "checked": "2026-12-23",
+  "checked": "2026-12-24",
   "perf": {
    "release": {
     "basis": "berita",
@@ -4311,7 +4311,7 @@
    }
   ],
   "source": "https://www.kawasaki-motor.co.id/id-id/sepeda-motor/klx/dual-purpose-150/klx150-xpl",
-  "checked": "2026-12-23",
+  "checked": "2026-12-24",
   "perf": {
    "release": {
     "basis": "berita",
@@ -4410,7 +4410,7 @@
    }
   ],
   "source": "https://www.kawasaki-motor.co.id/id-id/sepeda-motor/klx/supermoto/klx150sm",
-  "checked": "2026-12-23",
+  "checked": "2026-12-24",
   "perf": {
    "release": {
     "basis": "berita",
@@ -4509,7 +4509,7 @@
    }
   ],
   "source": "https://www.kawasaki-motor.co.id/id-id/sepeda-motor/klx/supermoto/klx150sm-se",
-  "checked": "2026-12-23",
+  "checked": "2026-12-24",
   "perf": {
    "release": {
     "basis": "berita",
@@ -4584,7 +4584,7 @@
    }
   ],
   "source": "https://www.kawasaki-motor.co.id/id-id/sepeda-motor/klx/dual-purpose-230-250/klx230",
-  "checked": "2026-12-23",
+  "checked": "2026-12-24",
   "perf": {
    "release": {
     "basis": "berita",
@@ -4691,7 +4691,7 @@
    }
   ],
   "source": "https://www.kawasaki-motor.co.id/id-id/sepeda-motor/klx/dual-purpose-230-250/klx230-df",
-  "checked": "2026-12-23",
+  "checked": "2026-12-24",
   "perf": {
    "release": {
     "basis": "berita",
@@ -4786,7 +4786,7 @@
    }
   ],
   "source": "https://www.kawasaki-motor.co.id/id-id/sepeda-motor/klx/dual-purpose-230-250/klx230-sherpa",
-  "checked": "2026-12-23",
+  "checked": "2026-12-24",
   "perf": {
    "release": {
     "basis": "berita",
@@ -4835,7 +4835,7 @@
    }
   ],
   "source": "https://www.kawasaki-motor.co.id/id-id/sepeda-motor/klx/off-road/klx230r",
-  "checked": "2026-12-23",
+  "checked": "2026-12-24",
   "perf": {
    "release": {
     "basis": "berita",
@@ -4934,7 +4934,7 @@
    }
   ],
   "source": "https://www.kawasaki-motor.co.id/id-id/sepeda-motor/klx/supermoto/klx230sm",
-  "checked": "2026-12-23",
+  "checked": "2026-12-24",
   "perf": {
    "release": {
     "basis": "berita",
@@ -5026,7 +5026,7 @@
    }
   ],
   "source": "https://www.kawasaki-motor.co.id/id-id/sepeda-motor/klx/dual-purpose-230-250/klx250",
-  "checked": "2026-12-23"
+  "checked": "2026-12-24"
  },
  {
   "id": "kawasaki-kx112",
@@ -5110,7 +5110,7 @@
    }
   ],
   "source": "https://www.kawasaki-motor.co.id/id-id/sepeda-motor/kx/kx-youth/kx112",
-  "checked": "2026-12-23",
+  "checked": "2026-12-24",
   "perf": {
    "release": {
     "basis": "berita",
@@ -5180,7 +5180,7 @@
    }
   ],
   "source": "https://www.kawasaki-motor.co.id/id-id/sepeda-motor/kx/kx-youth/kx85",
-  "checked": "2026-12-23",
+  "checked": "2026-12-24",
   "perf": {
    "release": {
     "basis": "berita (peluncuran KX85 24 Model Year di Indonesia; berita tidak menyebut label 'L' secara khusus)",
@@ -5275,7 +5275,7 @@
    }
   ],
   "source": "https://www.kawasaki-motor.co.id/id-id/sepeda-motor/meguro/retro-classic/meguro-s1",
-  "checked": "2026-12-23",
+  "checked": "2026-12-24",
   "perf": {
    "release": {
     "basis": "berita",
@@ -5386,7 +5386,7 @@
    }
   ],
   "source": "https://www.kawasaki-motor.co.id/id-id/sepeda-motor/ninja/sport/ninja-250",
-  "checked": "2026-12-23",
+  "checked": "2026-12-24",
   "perf": {
    "release": {
     "basis": "berita",
@@ -5485,7 +5485,7 @@
    }
   ],
   "source": "https://www.kawasaki-motor.co.id/id-id/sepeda-motor/ninja/hypersport/ninja-h2",
-  "checked": "2026-12-23",
+  "checked": "2026-12-24",
   "perf": {
    "release": {
     "basis": "berita",
@@ -5563,7 +5563,7 @@
    }
   ],
   "source": "https://www.kawasaki-motor.co.id/id-id/sepeda-motor/ninja/supersport/ninja-zx-10r",
-  "checked": "2026-12-23",
+  "checked": "2026-12-24",
   "perf": {
    "release": {
     "basis": "berita",
@@ -5674,7 +5674,7 @@
    }
   ],
   "source": "https://www.kawasaki-motor.co.id/id-id/sepeda-motor/ninja/supersport/ninja-zx-25r",
-  "checked": "2026-12-23",
+  "checked": "2026-12-24",
   "perf": {
    "release": {
     "basis": "berita",
@@ -5781,7 +5781,7 @@
    }
   ],
   "source": "https://www.kawasaki-motor.co.id/id-id/sepeda-motor/ninja/supersport/ninja-zx-4r",
-  "checked": "2026-12-23",
+  "checked": "2026-12-24",
   "perf": {
    "release": {
     "basis": "berita",
@@ -5888,7 +5888,7 @@
    }
   ],
   "source": "https://www.kawasaki-motor.co.id/id-id/sepeda-motor/ninja/supersport/ninja-zx-6r",
-  "checked": "2026-12-23",
+  "checked": "2026-12-24",
   "perf": {
    "release": {
     "basis": "berita",
@@ -5995,7 +5995,7 @@
    }
   ],
   "source": "https://www.kawasaki-motor.co.id/id-id/sepeda-motor/electric/ev/ninja-e-1",
-  "checked": "2026-12-23",
+  "checked": "2026-12-24",
   "perf": {
    "release": {
     "basis": "berita",
@@ -6089,7 +6089,7 @@
    }
   ],
   "source": "https://www.kawasaki-motor.co.id/id-id/sepeda-motor/stockman/stockman/stockman",
-  "checked": "2026-12-23",
+  "checked": "2026-12-24",
   "perf": {
    "release": {
     "basis": "berita",
@@ -6139,7 +6139,7 @@
    }
   ],
   "source": "https://www.kawasaki-motor.co.id/id-id/sepeda-motor/versys/adventure-touring/versys-1100",
-  "checked": "2026-12-23",
+  "checked": "2026-12-24",
   "perf": {
    "release": {
     "basis": "berita",
@@ -6234,7 +6234,7 @@
    }
   ],
   "source": "https://www.kawasaki-motor.co.id/id-id/sepeda-motor/versys/adventure-touring/versys-650",
-  "checked": "2026-12-23",
+  "checked": "2026-12-24",
   "perf": {
    "release": {
     "basis": "berita",
@@ -6332,7 +6332,7 @@
    }
   ],
   "source": "https://www.kawasaki-motor.co.id/id-id/sepeda-motor/versys/adventure-touring/versys-x-250",
-  "checked": "2026-12-23",
+  "checked": "2026-12-24",
   "perf": {
    "release": {
     "basis": "berita",
@@ -6435,7 +6435,7 @@
    }
   ],
   "source": "https://www.kawasaki-motor.co.id/id-id/sepeda-motor/vulcan/sport-cruiser/vulcan-s",
-  "checked": "2026-12-23",
+  "checked": "2026-12-24",
   "perf": {
    "release": {
     "basis": "berita",
@@ -6538,7 +6538,7 @@
    }
   ],
   "source": "https://www.kawasaki-motor.co.id/id-id/sepeda-motor/w/retro-classic/2024-w175l",
-  "checked": "2026-12-23",
+  "checked": "2026-12-24",
   "perf": {
    "release": {
     "basis": "berita",
@@ -6630,7 +6630,7 @@
    }
   ],
   "source": "https://www.kawasaki-motor.co.id/id-id/sepeda-motor/w/retro-classic/w175-street",
-  "checked": "2026-12-23",
+  "checked": "2026-12-24",
   "perf": {
    "release": {
     "basis": "berita",
@@ -6725,7 +6725,7 @@
    }
   ],
   "source": "https://www.kawasaki-motor.co.id/id-id/sepeda-motor/w/retro-classic/w230",
-  "checked": "2026-12-23",
+  "checked": "2026-12-24",
   "perf": {
    "release": {
     "basis": "berita",
@@ -6824,7 +6824,7 @@
    }
   ],
   "source": "https://www.kawasaki-motor.co.id/id-id/sepeda-motor/w/retro-classic/w800",
-  "checked": "2026-12-23",
+  "checked": "2026-12-24",
   "perf": {
    "release": {
     "basis": "berita",
@@ -6931,7 +6931,7 @@
    }
   ],
   "source": "https://www.kawasaki-motor.co.id/id-id/sepeda-motor/electric/ev/z-e-1",
-  "checked": "2026-12-23",
+  "checked": "2026-12-24",
   "perf": {
    "release": {
     "basis": "berita",
@@ -7030,7 +7030,7 @@
    }
   ],
   "source": "https://www.kawasaki-motor.co.id/id-id/sepeda-motor/z/supernaked/z1000",
-  "checked": "2026-12-23",
+  "checked": "2026-12-24",
   "perf": {
    "release": {
     "basis": "berita",
@@ -7110,7 +7110,7 @@
    }
   ],
   "source": "https://www.kawasaki-motor.co.id/id-id/sepeda-motor/z/mini-naked/z125-pro",
-  "checked": "2026-12-23",
+  "checked": "2026-12-24",
   "perf": {
    "release": {
     "basis": "berita",
@@ -7221,7 +7221,7 @@
    }
   ],
   "source": "https://www.kawasaki-motor.co.id/id-id/sepeda-motor/z/supernaked/z900",
-  "checked": "2026-12-23",
+  "checked": "2026-12-24",
   "perf": {
    "release": {
     "basis": "berita",
@@ -7319,7 +7319,7 @@
    }
   ],
   "source": "https://www.kawasaki-motor.co.id/id-id/sepeda-motor/z/retro-sport/z900rs",
-  "checked": "2026-12-23",
+  "checked": "2026-12-24",
   "perf": {
    "release": {
     "basis": "berita",
@@ -7370,7 +7370,7 @@
   "gallery": [],
   "trusted_images": true,
   "source": "https://www.suzuki.co.id/motorcycle/access125",
-  "checked": "2026-12-24",
+  "checked": "2026-12-25",
   "perf": {
    "release": {
     "basis": "berita",
@@ -7416,7 +7416,7 @@
   "gallery": [],
   "trusted_images": true,
   "source": "https://www.suzuki.co.id/motorcycle/address-fi",
-  "checked": "2026-12-24",
+  "checked": "2026-12-25",
   "perf": {
    "release": {
     "basis": "berita",
@@ -7471,7 +7471,7 @@
   "gallery": [],
   "trusted_images": true,
   "source": "https://www.suzuki.co.id/motorcycle/burgman-street-125ex",
-  "checked": "2026-12-24",
+  "checked": "2026-12-25",
   "perf": {
    "release": {
     "basis": "berita",
@@ -7530,7 +7530,7 @@
   "gallery": [],
   "trusted_images": true,
   "source": "https://www.suzuki.co.id/motorcycle/gsx-r150",
-  "checked": "2026-12-24",
+  "checked": "2026-12-25",
   "perf": {
    "release": {
     "basis": "berita",
@@ -7589,7 +7589,7 @@
   "gallery": [],
   "trusted_images": true,
   "source": "https://www.suzuki.co.id/motorcycle/gsx-s150",
-  "checked": "2026-12-24",
+  "checked": "2026-12-25",
   "perf": {
    "release": {
     "basis": "berita",
@@ -7641,7 +7641,7 @@
   "gallery": [],
   "trusted_images": true,
   "source": "https://www.suzuki.co.id/motorcycle/nex-crossover",
-  "checked": "2026-12-24",
+  "checked": "2026-12-25",
   "perf": {
    "release": {
     "basis": "berita",
@@ -7688,7 +7688,7 @@
   "gallery": [],
   "trusted_images": true,
   "source": "https://www.suzuki.co.id/motorcycle/nex-ii-elegant",
-  "checked": "2026-12-24",
+  "checked": "2026-12-25",
   "perf": {
    "release": {
     "basis": "berita",
@@ -7739,7 +7739,7 @@
   "gallery": [],
   "trusted_images": true,
   "source": "https://www.suzuki.co.id/motorcycle/satria",
-  "checked": "2026-12-24",
+  "checked": "2026-12-25",
   "perf": {
    "release": {
     "basis": "berita",
@@ -7788,7 +7788,7 @@
   "gallery": [],
   "trusted_images": true,
   "source": "https://www.suzuki.co.id/motorcycle/v-strom-250sx",
-  "checked": "2026-12-24",
+  "checked": "2026-12-25",
   "perf": {
    "release": {
     "basis": "berita",
@@ -9304,7 +9304,7 @@
   "gallery": [],
   "trusted_images": true,
   "source": "https://www.yamaha-motor.co.id/product/xmax-connected/",
-  "checked": "2026-12-24",
+  "checked": "2026-12-25",
   "perf": {
    "release": {
     "basis": "berita",
@@ -9363,7 +9363,7 @@
   "gallery": [],
   "trusted_images": true,
   "source": "https://www.yamaha-motor.co.id/product/xsr-155/",
-  "checked": "2026-12-24",
+  "checked": "2026-12-25",
   "perf": {
    "release": {
     "basis": "berita",
@@ -9420,7 +9420,7 @@
   "gallery": [],
   "trusted_images": true,
   "source": "https://www.yamaha-motor.co.id/product/yz125x/",
-  "checked": "2026-12-24",
+  "checked": "2026-12-25",
   "perf": {
    "speed": {
     "basis": "uji",
@@ -9465,7 +9465,7 @@
   "gallery": [],
   "trusted_images": true,
   "source": "https://www.yamaha-motor.co.id/product/yz250fx/",
-  "checked": "2026-12-24"
+  "checked": "2026-12-25"
  },
  {
   "id": "yamaha-yz250x",
@@ -9504,6 +9504,6 @@
   "gallery": [],
   "trusted_images": true,
   "source": "https://www.yamaha-motor.co.id/product/yz250x/",
-  "checked": "2026-12-24"
+  "checked": "2026-12-25"
  }
 ]
